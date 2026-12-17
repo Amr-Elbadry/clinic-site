@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تواصل وحجز موعد — عيادة سما لطب الأسنان</title>
+<meta name="description" content="احجز موعدك في عيادة سما لطب الأسنان: فورم حجز سريع، رقم التليفون، العنوان ومواعيد العمل.">
+<meta name="theme-color" content="#0f4c5c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230f4c5c'/%3E%3Cpath d='M16 8c-2.6 0-3.4 1.3-5 1.3-1.6 0-3 1.2-3 3.4 0 3 1.4 4.2 2 6.4.4 1.6.6 3.9 1.9 3.9 1.5 0 1.1-2.8 2.1-4.6.4-.7 1.6-.7 2 0 1 1.8.6 4.6 2.1 4.6 1.3 0 1.5-2.3 1.9-3.9.6-2.2 2-3.4 2-6.4 0-2.2-1.4-3.4-3-3.4-1.6 0-2.4-1.3-5-1.3Z' fill='white'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-tooth" viewBox="0 0 24 24"><path d="M12 3.5c-2.2 0-2.9 1.2-4.3 1.2-1.4 0-2.6 1-2.6 2.9 0 2.6 1.2 3.6 1.7 5.5.4 1.4.5 3.4 1.6 3.4 1.3 0 1-2.4 1.8-4 .4-.6 1.4-.6 1.8 0 .8 1.6.5 4 1.8 4 1.1 0 1.2-2 1.6-3.4.5-1.9 1.7-2.9 1.7-5.5 0-1.9-1.2-2.9-2.6-2.9-1.4 0-2.1-1.2-4.3-1.2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M20.5 16.6v2.4a1.5 1.5 0 0 1-1.7 1.5 17 17 0 0 1-7.4-2.6 16.7 16.7 0 0 1-5.1-5.1A17 17 0 0 1 3.7 5.4 1.5 1.5 0 0 1 5.2 3.7h2.4a1.5 1.5 0 0 1 1.5 1.3c.1.9.3 1.7.6 2.5a1.5 1.5 0 0 1-.3 1.6L8.2 10.2a13 13 0 0 0 5.6 5.6l1.1-1.2a1.5 1.5 0 0 1 1.6-.3c.8.3 1.6.5 2.5.6a1.5 1.5 0 0 1 1.5 1.7Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m3.8 7 8.2 6 8.2-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M19 12H5m0 0 6-6m-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="عيادة سما — الصفحة الرئيسية">
+      <span class="logo__mark"><svg width="22" height="22"><use href="#i-tooth"/></svg></span>
+      <span class="logo__text"><strong>عيادة سما</strong><small>طب وتجميل الأسنان</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+      <a href="index.html" class="nav__link">الرئيسية</a>
+      <a href="services.html" class="nav__link">الخدمات</a>
+      <a href="contact.html" class="nav__link is-active" aria-current="page">تواصل معنا</a>
+      <a href="contact.html#booking" class="btn btn--primary btn--sm nav__cta">احجز موعد</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="page-head">
+    <div class="container">
+      <nav class="crumbs" aria-label="مسار التصفح"><a href="index.html">الرئيسية</a><span aria-hidden="true">/</span><span>تواصل معنا</span></nav>
+      <h1>احجز موعدك</h1>
+      <p class="page-head__lead">اختار الخدمة والوقت اللي يناسبك، ونتواصل معاك في نفس اليوم لتأكيد الميعاد.</p>
+    </div>
+  </section>
+
+  <section class="section section--tight" id="booking">
+    <div class="container contact-grid">
+      <div class="booking-card">
+        <h2>بيانات الحجز</h2>
+        <p class="booking-card__sub">الحقول المعلّمة بـ <span class="req">*</span> مطلوبة.</p>
+
+        <form class="form" id="bookingForm" novalidate>
+          <div class="form__row">
+            <div class="field">
+              <label for="name">الاسم بالكامل <span class="req">*</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="مثال: أحمد محمود" aria-describedby="err-name">
+              <small class="field__error" id="err-name" role="alert"></small>
+            </div>
+            <div class="field">
+              <label for="phone">رقم الموبايل <span class="req">*</span></label>
+              <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" aria-describedby="err-phone">
+              <small class="field__error" id="err-phone" role="alert"></small>
+            </div>
+          </div>
+
+          <div class="form__row">
+            <div class="field">
+              <label for="service">الخدمة <span class="req">*</span></label>
+              <div class="select-field">
+                <select id="service" name="service" aria-describedby="err-service">
+                  <option value="">اختار الخدمة</option>
+                  <option value="consult">استشارة وفحص</option>
+                  <option value="ortho">تقويم أسنان</option>
+                  <option value="implant">زراعة أسنان</option>
+                  <option value="whitening">تبييض أو فينير</option>
+                  <option value="root">علاج جذور أو حشو</option>
+                  <option value="kids">أسنان أطفال</option>
+                  <option value="cleaning">تنظيف وتلميع</option>
+                </select>
+              </div>
+              <small class="field__error" id="err-service" role="alert"></small>
+            </div>
+            <div class="field">
+              <label for="date">التاريخ المفضل <span class="req">*</span></label>
+              <input id="date" name="date" type="date" aria-describedby="err-date">
+              <small class="field__error" id="err-date" role="alert"></small>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="message">ملاحظات <span class="field__optional">اختياري</span></label>
+            <textarea id="message" name="message" rows="3" maxlength="400" placeholder="مثال: عندي ألم في الضرس الشمال من يومين"></textarea>
+          </div>
+
+          <label class="consent">
+            <input type="checkbox" id="consent" name="consent">
+            <span>موافق إن العيادة تتواصل معايا على الرقم ده لتأكيد الميعاد.</span>
+          </label>
+          <small class="field__error" id="err-consent" role="alert"></small>
+
+          <button class="btn btn--primary btn--block" type="submit">إرسال طلب الحجز</button>
+          <p class="form__note">ده فورم تجريبي — مفيش بيانات بتتبعت لأي سيرفر، الطلب بيتعرض على الشاشة بس.</p>
+        </form>
+
+        <div class="form-success" id="formSuccess" hidden>
+          <span class="form-success__icon"><svg width="22" height="22"><use href="#i-check"/></svg></span>
+          <h3>وصلنا طلبك</h3>
+          <p id="successSummary">هنكلمك على الرقم اللي كتبته لتأكيد الميعاد.</p>
+          <button class="btn btn--ghost btn--sm" type="button" id="bookAgain">حجز موعد تاني</button>
+        </div>
+      </div>
+
+      <aside class="contact-aside">
+        <div class="info-card">
+          <h2>بيانات العيادة</h2>
+          <ul class="info-list">
+            <li>
+              <span class="info-list__icon"><svg width="18" height="18"><use href="#i-pin"/></svg></span>
+              <div><strong>العنوان</strong><p>التجمع الخامس، شارع التسعين الشمالي، الدور الثالث — القاهرة الجديدة</p></div>
+            </li>
+            <li>
+              <span class="info-list__icon"><svg width="18" height="18"><use href="#i-phone"/></svg></span>
+              <div><strong>التليفون</strong><p><a href="tel:+201001234567"><bdi dir="ltr">0100 123 4567</bdi></a></p></div>
+            </li>
+            <li>
+              <span class="info-list__icon"><svg width="18" height="18"><use href="#i-mail"/></svg></span>
+              <div><strong>الإيميل</strong><p><a href="mailto:hello@sama-dental.example">hello@sama-dental.example</a></p></div>
+            </li>
+            <li>
+              <span class="info-list__icon"><svg width="18" height="18"><use href="#i-clock"/></svg></span>
+              <div><strong>المواعيد</strong><p>السبت — الخميس: 10 ص — 9 م<br>الجمعة: 2 م — 8 م</p></div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="map-card" role="img" aria-label="خريطة توضيحية لموقع العيادة في التجمع الخامس">
+          <div class="map-card__grid" aria-hidden="true"></div>
+          <div class="map-card__pin" aria-hidden="true"><svg width="22" height="22"><use href="#i-pin"/></svg></div>
+          <p class="map-card__label">التجمع الخامس — القاهرة الجديدة</p>
+        </div>
+
+        <div class="tip-card">
+          <h3>قبل ما تيجي</h3>
+          <ul class="tick-list">
+            <li><svg width="16" height="16"><use href="#i-check"/></svg> هات بطاقتك وأي أشعة قديمة</li>
+            <li><svg width="16" height="16"><use href="#i-check"/></svg> اكتب الأدوية اللي بتاخدها بانتظام</li>
+            <li><svg width="16" height="16"><use href="#i-check"/></svg> لو عندك ألم حاد، كلمنا على طول</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="logo logo--footer" href="index.html">
+        <span class="logo__mark"><svg width="20" height="20"><use href="#i-tooth"/></svg></span>
+        <span class="logo__text"><strong>عيادة سما</strong><small>طب وتجميل الأسنان</small></span>
+      </a>
+      <p class="footer-note">رعاية أسنان هادية وواضحة، في قلب القاهرة الجديدة.</p>
+    </div>
+    <div>
+      <h3>الصفحات</h3>
+      <ul class="footer-list">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="services.html">الخدمات</a></li>
+        <li><a href="contact.html">تواصل معنا</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>المواعيد</h3>
+      <ul class="footer-list footer-list--plain">
+        <li>السبت — الخميس: 10 ص — 9 م</li>
+        <li>الجمعة: 2 م — 8 م</li>
+      </ul>
+    </div>
+    <div>
+      <h3>تواصل</h3>
+      <ul class="footer-list">
+        <li><a href="tel:+201001234567"><bdi dir="ltr">0100 123 4567</bdi></a></li>
+        <li><a href="mailto:hello@sama-dental.example">hello@sama-dental.example</a></li>
+        <li>التجمع الخامس، القاهرة الجديدة</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 عيادة سما لطب الأسنان. جميع الحقوق محفوظة.</p>
+    <p class="footer-bottom__demo">موقع تجريبي لأغراض العرض — الأرقام والعناوين توضيحية.</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
