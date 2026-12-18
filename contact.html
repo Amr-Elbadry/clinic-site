@@ -46,7 +46,8 @@
     <div class="container">
       <nav class="crumbs" aria-label="مسار التصفح"><a href="index.html">الرئيسية</a><span aria-hidden="true">/</span><span>تواصل معنا</span></nav>
       <h1>احجز موعدك</h1>
-      <p class="page-head__lead">اختار الخدمة والوقت اللي يناسبك، ونتواصل معاك في نفس اليوم لتأكيد الميعاد.</p>
+      <p class="page-head__lead">اختار الخدمة والوقت اللي يناسبك، وشوف شكل الطلب. الفورم تجريبي — مفيش بيانات بتتبعت أو بتتحفظ.</p>
+      <p class="demo-note">نسخة تجريبية — صفحة عرض أعمال. الأرقام والعنوان توضيحية.</p>
     </div>
   </section>
 
@@ -54,7 +55,7 @@
     <div class="container contact-grid">
       <div class="booking-card">
         <h2>بيانات الحجز</h2>
-        <p class="booking-card__sub">الحقول المعلّمة بـ <span class="req">*</span> مطلوبة.</p>
+        <p class="booking-card__sub">الحقول المعلّمة بـ <span class="req">*</span> مطلوبة. ده نموذج تجريبي — الطلب بيتعرض على الشاشة بس، ومش بيتبعت ولا بيتحفظ في أي مكان.</p>
 
         <form class="form" id="bookingForm" novalidate>
           <div class="form__row">
@@ -101,18 +102,18 @@
 
           <label class="consent">
             <input type="checkbox" id="consent" name="consent">
-            <span>موافق إن العيادة تتواصل معايا على الرقم ده لتأكيد الميعاد.</span>
+            <span>فاهم إن ده نموذج تجريبي، ومفيش بيانات بتتبعت أو بتتحفظ.</span>
           </label>
           <small class="field__error" id="err-consent" role="alert"></small>
 
           <button class="btn btn--primary btn--block" type="submit">إرسال طلب الحجز</button>
-          <p class="form__note">ده فورم تجريبي — مفيش بيانات بتتبعت لأي سيرفر، الطلب بيتعرض على الشاشة بس.</p>
+          <p class="form__note">نموذج تجريبي لعرض الأعمال — مفيش بيانات بتتبعت لأي سيرفر ولا بتتحفظ، والطلب بيتعرض على الشاشة بس.</p>
         </form>
 
         <div class="form-success" id="formSuccess" hidden>
           <span class="form-success__icon"><svg width="22" height="22"><use href="#i-check"/></svg></span>
-          <h3>وصلنا طلبك</h3>
-          <p id="successSummary">هنكلمك على الرقم اللي كتبته لتأكيد الميعاد.</p>
+          <h3>شكل الطلب التجريبي</h3>
+          <p id="successSummary">ده نموذج تجريبي — الطلب بيتعرض على الشاشة بس، ومفيش بيانات بتتبعت ولا بتتحفظ.</p>
           <button class="btn btn--ghost btn--sm" type="button" id="bookAgain">حجز موعد تاني</button>
         </div>
       </div>
@@ -127,7 +128,7 @@
             </li>
             <li>
               <span class="info-list__icon"><svg width="18" height="18"><use href="#i-phone"/></svg></span>
-              <div><strong>التليفون</strong><p><a href="tel:+201001234567"><bdi dir="ltr">0100 123 4567</bdi></a></p></div>
+              <div><strong>التليفون</strong><p>0100 000 0000 <span class="demo-tag">(رقم تجريبي)</span></p></div>
             </li>
             <li>
               <span class="info-list__icon"><svg width="18" height="18"><use href="#i-mail"/></svg></span>
@@ -186,7 +187,7 @@
     <div>
       <h3>تواصل</h3>
       <ul class="footer-list">
-        <li><a href="tel:+201001234567"><bdi dir="ltr">0100 123 4567</bdi></a></li>
+        <li>0100 000 0000 <span class="demo-tag">(رقم تجريبي)</span></li>
         <li><a href="mailto:hello@sama-dental.example">hello@sama-dental.example</a></li>
         <li>التجمع الخامس، القاهرة الجديدة</li>
       </ul>

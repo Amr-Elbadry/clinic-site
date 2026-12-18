@@ -159,8 +159,8 @@
     var pretty = day.toLocaleDateString("ar-EG", { weekday: "long", day: "numeric", month: "long" });
 
     if (summary) {
-      summary.textContent = "شكرًا " + name.split(" ")[0] + "، طلب " + serviceText +
-        " يوم " + pretty + " اتسجل. هنكلمك على " + phone + " لتأكيد الميعاد.";
+      summary.textContent = "شكرًا " + name.split(" ")[0] + ". ده نموذج تجريبي، فطلب " + serviceText +
+        " يوم " + pretty + " اتعرض على الشاشة بس — مفيش بيانات اتبعتت ولا اتحفظت، ومفيش حد هيتواصل معاك.";
     }
     form.hidden = true;
     success.hidden = false;
